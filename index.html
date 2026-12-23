@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Werkbank">
+<link rel="icon" type="image/png" href="symbol.png">
+<link rel="apple-touch-icon" href="symbol.png">
+<link rel="stylesheet" href="stil.css">
+<title>KI-Werkbank (Demo)</title>
+</head>
+<body>
+<header>
+  <div class="kopf"><h1>KI-Werkbank</h1><p>Entwickelt von einem Menschen und der KI Claude. Erfundene Daten, Ihre Eingaben bleiben in diesem Browser.</p></div>
+  <nav aria-label="Bereiche"><ul id="reiter"></ul></nav>
+</header>
+<main id="ansicht" tabindex="-1"></main>
+<p id="meldung" role="status"></p>
+<div id="helfer"></div>
+<section id="vorfuehrung" aria-label="Vorführung"></section>
+<script src="kern.js"></script>
+<script src="diagramme.js"></script>
+<script src="helfer.js"></script>
+<script src="vorfuehrung.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
